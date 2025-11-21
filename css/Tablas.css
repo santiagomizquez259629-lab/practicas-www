@@ -1,0 +1,19 @@
+*{margin: 0px;
+padding: 0px;}
+
+body {background-color: beige;}
+
+h1{background-color: blue;
+padding: 25px 0px;
+text-align: center;
+color: rgb(240, 228, 228);}
+
+.tablas {width: 50%;
+    background-color: yellow;
+margin: 24px auto;
+text-align: center;}
+
+.horario{width:50%;
+background-color: rgb(255, 189, 6);
+margin: 24px auto;
+text-align: center;}

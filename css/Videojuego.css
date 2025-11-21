@@ -1,0 +1,147 @@
+/*DOCUMENTO CSS*/
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0f1724;
+  --card-bg: #101a2f;
+  --accent: #f4a261;
+  --text: #f2f3f5;
+  --muted: #c3cad6;
+  --radius: 14px;
+  --gap: 28px;
+  --max-width: 1250px;
+  --header-height: 120px;
+}
+
+/* Página general */
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #071124, #0f1724 60%);
+  color: var(--text);
+  line-height: 1.5;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.site-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  width: 100%;
+  height: var(--header-height);
+  background: rgba(255,255,255,0.05);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 22px rgba(2,6,23,0.7);
+}
+
+.header-inner h1 {
+  font-size: 2.9rem; /* ligeramente más grande */
+  letter-spacing: 1.5px;
+  color: var(--text);
+}
+
+.header-inner .bi {
+  font-size: 2rem;
+  color: var(--accent);
+}
+
+/* Contenedor de juegos */
+.games-container {
+  max-width: var(--max-width);
+  width: 100%;
+  display: flex;
+  gap: var(--gap);
+  justify-content: space-between;
+  align-items: stretch;
+  margin-bottom: 50px;
+}
+
+/* Cada card */
+.game {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.game-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  border-radius: var(--radius);
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 10px 28px rgba(2,6,23,0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 12px 32px rgba(2,6,23,0.75);
+}
+
+/* Imagen */
+.game-card img {
+  width: 100%;
+  height: 380px; /* más grande */
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Título */
+.game-card h3 {
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  color: var(--text);
+}
+
+/* Descripción */
+.game-card p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  padding: 0 12px 10px;
+  line-height: 1.6;
+}
+
+/* Footer simple */
+footer {
+  width: 100%;
+  max-width: var(--max-width);
+  height: 80px;
+  margin-top: 30px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 0 0 14px 14px;
+}
+
+/* Responsivo */
+@media (max-width: 960px) {
+  .games-container {
+    flex-direction: column;
+  }
+  .game-card img {
+    height: 330px;
+  }
+  .game-card {
+    padding: 20px;
+  }
+}

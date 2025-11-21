@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currículum Vitae - Nombre Apellido</title>
+
+  
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+
+  
+  <link rel="stylesheet" href="../css/Curriculumvitae.css" />
+</head>
+<body>
+  
+  <header class="site-header" role="banner">
+    <div class="inner-header">
+      <div class="header-left">
+        <h1 class="name">Michel smith</h1>
+        <p class="role">Diseñador UX / Desarrollador Frontend</p>
+      </div>
+      <div class="header-contact">
+        <p><i class="bi bi-telephone-fill" aria-hidden="true"></i> +52 55 1234 5678</p>
+        <p><i class="bi bi-envelope-fill" aria-hidden="true"></i> correo@ejemplo.com</p>
+      </div>
+    </div>
+  </header>
+
+  
+  <main class="container" role="main">
+    
+    <aside class="sidebar" aria-label="Información personal y contacto">
+      <div class="profile-photo">
+        
+        <img src="https://media.gettyimages.com/id/1277789815/es/foto/portrait-of-man-with-quizzical-expression.jpg?s=612x612&w=0&k=20&c=0iqN0yJyuAF5RKWdSICiopj_XbfNCht6vBUipYagTyQ=" alt="Foto de perfil de Nombre Apellido" />
+      </div>
+
+      <section class="quick-contact">
+        <h2><i class="bi bi-person-circle"></i> Datos</h2>
+        <ul>
+          <li><strong>Teléfono:</strong> +52 55 1234 5678</li>
+          <li><strong>Email:</strong> correo@ejemplo.com</li>
+          <li><strong>Ubicación:</strong> Ciudad, País</li>
+        </ul>
+      </section>
+
+      <section class="socials">
+        <h2><i class="bi bi-share-fill"></i> Redes</h2>
+        <nav aria-label="Redes sociales">
+          <ul>
+            <li><a href="#" aria-label="LinkedIn (enlace de ejemplo)"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+            <li><a href="#" aria-label="GitHub (enlace de ejemplo)"><i class="bi bi-github"></i> GitHub</a></li>
+            <li><a href="#" aria-label="Twitter (enlace de ejemplo)"><i class="bi bi-twitter"></i> Twitter</a></li>
+          </ul>
+        </nav>
+      </section>
+    </aside>
+
+   
+    <div class="content">
+      
+      <article class="section abstract" aria-labelledby="abstract-heading">
+        <h2 id="abstract-heading"><i class="bi bi-file-text-fill"></i> Resumen</h2>
+        <p>
+          Profesional con experiencia en diseño de interfaces y desarrollo frontend.
+          Busco oportunidades para colaborar en proyectos que mejoren la experiencia del usuario
+          combinando diseño centrado en la persona y buenas prácticas de código.
+        </p>
+      </article>
+
+      
+      <section class="section education" aria-labelledby="education-heading">
+        <h2 id="education-heading"><i class="bi bi-mortarboard-fill"></i> Educación</h2>
+
+        <article class="education-item">
+          <h3>Licenciatura en Diseño Digital</h3>
+          <p class="meta">Universidad Ejemplo — 2016 — 2020</p>
+          <p>Enfoque en diseño de interacción, prototipado y fundamentos de UX.</p>
+        </article>
+
+        <article class="education-item">
+          <h3>Curso: Desarrollo Frontend</h3>
+          <p class="meta">Bootcamp Frontend — 2021</p>
+          <p>HTML, CSS moderno, JavaScript y buenas prácticas de accesibilidad.</p>
+        </article>
+      </section>
+
+      
+      <section class="section experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading"><i class="bi bi-briefcase-fill"></i> Experiencia Profesional</h2>
+
+        <article class="job">
+          <h3>Nombre de la Empresa — Diseñador Frontend</h3>
+          <p class="meta">2022 — Presente</p>
+          <ul>
+            <li>Diseño y construcción de componentes UI reutilizables.</li>
+            <li>Colaboración con equipos de producto para mejorar métricas de conversión.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <h3>Agencia Ejemplo — UX/UI Junior</h3>
+          <p class="meta">2020 — 2022</p>
+          <ul>
+            <li>Prototipado rápido para pruebas con usuarios.</li>
+            <li>Participación en investigación y pruebas de usabilidad.</li>
+          </ul>
+        </article>
+      </section>
+
+      
+      <section class="section skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading"><i class="bi bi-tools"></i> Habilidades</h2>
+
+        <div class="skills-grid">
+          <div class="skill-block">
+            <h4>Hard Skills</h4>
+            <ul>
+              <li>HTML5 &amp; CSS3 (Flexbox, Grid)</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React / Vue (básico)</li>
+              <li>Prototipado: Figma, Adobe XD</li>
+            </ul>
+          </div>
+
+          <div class="skill-block">
+            <h4>Soft Skills</h4>
+            <ul>
+              <li>Comunicación efectiva</li>
+              <li>Trabajo en equipo</li>
+              <li>Resolución de problemas</li>
+              <li>Gestión del tiempo</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading"><i class="bi bi-envelope-paper-fill"></i> Contáctame</h2>
+
+        <form class="contact-form" action="#" method="post" aria-label="Formulario de contacto para empleo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+
+          <label for="message">Mensaje (opcional)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Hola — me interesa tu perfil..."></textarea>
+
+          <button type="submit" class="btn-submit">Enviar solicitud</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  
+  <footer class="site-footer" role="contentinfo">
+    <div class="inner-footer">
+      <p>&copy; <span id="year"></span> Nombre Apellido — CV de ejemplo</p>
+      <p class="footer-contact">Tel: +52 55 1234 5678</p>
+    </div>
+  </footer>
+
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
